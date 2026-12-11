@@ -1,0 +1,36 @@
+(defpoll bat :interval "1s"
+  "cat /sys/class/power_supply/AC/online")
+  
+(defwidget b []
+(box bat (label :class "f" :text "⚡")))
+
+(defwindow main2
+  :monitor 0
+  :geometry (geometry
+    :x "0%"
+    :y "1%"
+    :width "4%"
+    :height "30px"
+  :anchor "bottom right")
+  :stacking "bg"
+  (b)
+  )
+
+(defpoll bat2 :interval "1m"
+  "cat /sys/class/power_supply/BAT0/capacity | awk '{print $1 \"%\"}'")
+
+(defwidget b2 []
+(box bat2))
+
+
+(defwindow main
+  :monitor 0
+  :geometry (geometry
+    :x "0%"
+    :y "4.5%"
+    :width "3%"
+    :height "30px"
+  :anchor "bottom right")
+  :stacking "bg"
+  (b2)
+  )

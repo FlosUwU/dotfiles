@@ -1,0 +1,3 @@
+#!/bin/sh
+
+eww open -c ~/.config/eww/bar/ main

@@ -1,0 +1,19 @@
+(defwidget clock_module []
+  (box :class "module module-clock" :space-evenly "false" :orientation "h"
+    (label :text " " :class "clock_start_pad" )
+    (label :text {formattime(EWW_TIME, "%H:%M")}  :class "clock_hour" )))
+
+
+(defwindow main
+  :monitor 0
+  :geometry (geometry
+    :x "7%"
+    :y "4%"
+    :width "25%"
+    :height "25%"
+  :anchor "top left")
+  :stacking "bg"
+  :namespace "dock"
+
+  (box :class "bar_class" :orientation "h"
+    (clock_module)))

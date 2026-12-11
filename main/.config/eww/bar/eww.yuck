@@ -1,0 +1,35 @@
+(defpoll time :interval "1s"
+  "date '+%H:%M'"
+)
+
+(defpoll ps :interval "10s"
+  "cat /proc/loadavg | awk '{print $1 \"%\"}'"
+)
+
+(defpoll mem :interval "10s"
+ "echo \"$(( ($(df -B1 / --output=used | tail -n 1) - $(du -B1 /swapfile | cut -f1)) / 1024 / 1024 / 1024 ))G\"" )
+
+(defpoll op :interval "10s"
+ "free | grep Mem | awk '{printf \"%.0f%%\\n\", ($3/$2)*100 \"%\" }' " )
+
+(defwidget left []
+  (box :halign "end" :class "left" (box :class "clock" time)))
+
+(defwidget right []
+  (box :halign "start" :class "right" (box :class "space" (label :text "⏻") mem (label :text "")ps (label :text "")op )))
+
+(defwindow main
+  :monitor 0
+  :geometry (geometry
+    :x "0%"
+    :y "0.5%"
+    :width "99.5%"
+    :height "30px"
+  :anchor "top center")
+  :stacking "fg"
+  :namespace "dock"
+  :exclusive true
+  (box
+    (right)
+    (left)))
+

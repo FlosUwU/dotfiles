@@ -1,0 +1,22 @@
+.main {
+  font-family: Monocraft;
+  font-size: 15px;
+  color: #bed3dc;
+  background-color: transparent;
+}
+
+.left,
+.right {
+  background-color: rgba($color: rgb(0 0 0), $alpha: 0.7);
+  border: 3px solid #bed3dc;
+  border-radius: 5px;
+  font-family: Monocraft;
+  font-size: 15px;
+  color: #bed3dc;
+}
+
+.clock {
+  margin: 0 10 0 10;
+}
+
+.space {}

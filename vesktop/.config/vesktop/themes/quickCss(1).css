@@ -1,0 +1,231 @@
+:root, .theme-dark, .theme-light {
+    --background-primary: transparent !important;
+    --background-secondary: transparent !important;
+    --background-secondary-alt: transparent !important;
+    --background-tertiary: transparent !important;
+    --background-accent: transparent !important;
+    --bg-overlay-chat: transparent !important;
+    --bg-overlay-app-frame: transparent !important;
+    --bg-overlay-guilds: transparent !important;
+    --background-modifier-accent: transparent !important;
+}
+html, body, #app-mount, [class*="appMount_"], [class*="app_"], [class*="bg_"] {
+    background: transparent !important;
+    will-change: none !important;
+    contain: none !important;
+}
+
+#app-mount *:not([class*="username_"]), [class*="chatContent_"],
+[class*="app_"], [class*="bg_"] {
+    background-color: transparent;
+}
+
+[class*="base_"] {
+    background: rgba(20, 1, 30, 0.40) !important;
+}
+
+[class*="title_"]::before {
+    display: none !important;
+}
+
+[class*="typing_"],
+[class*="messagesWrapper_"] > [class*="scroller_"] {
+    padding-bottom: 3px !important;
+}
+
+[class*="form_"], [class*="typing_"], [class*="cooldown_"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+[class*="form_"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+[class*="form_"] {
+    margin-top: 3px !important;
+    padding-bottom: 1px !important;
+}
+
+[class*="channelTextArea_"] {
+    background: transparent !important;
+    border: none !important;
+    margin-top: -20px !important;
+}
+
+[class*="textArea_"] {
+    background: rgba(0, 0, 0, 0.142) !important;
+    border: 1px solid rgba(135, 133, 133, 0.069) !important;
+    border-radius: 15px !important;
+    max-width: 1000px !important;
+    margin-right: auto !important;
+    margin-left: -5px !important;
+}
+
+.placeholder_SHcSVi {
+    margin-left: 15px !important;
+}
+
+[class*="buttons_"] {
+    background: rgba(0, 0, 0, 0.142) !important;
+    border: 1px solid rgba(125, 125, 125, 0.074) !important;
+    border-radius: 15px !important;
+    padding: 0 8px !important;
+}
+
+[class*="attachWrapper_"] {
+    display: none !important;
+}
+
+[class*="channelTextArea_"] button[aria-label^="Upload"],
+[class*="channelTextArea_"] button[aria-label^="Прикрепить"] {
+    display: none !important;
+}
+
+button[aria-label^="Приблизить"] {
+    display: none;
+}
+
+[class*="standardSidebarView_"] * {
+    background-color: transparent !important;
+}
+
+.outerContainer__F9ieB, .layoutContainer_s3DB6Y {
+    background: rgba(30, 31, 34, 0.5) !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+.outerContainer_e44912 {
+     background: rgb(27 26 30 / 50%) !important;
+ }
+
+ .carouselModal_d3a6f0 {
+    background: rgb(27 26 30 / 80%) !important;
+ }
+
+ .lineClamp1__4bd52 {
+    color: white;
+ }
+
+ .panels_pog62O {
+    background: rgb(5 5 6 / 45%) !important;
+    max-width: 200px !important;
+ }
+
+[class*="panels_"] {
+    position: fixed !important;
+    bottom: 135px !important;
+    left: 0 !important;
+    width: 70px !important;
+    z-index: 100 !important;
+    background: transparent !important;
+}
+
+[class*="panels_"] [class*="container_"] {
+    flex-direction: column !important;
+    height: auto !important;
+    padding: 8px 0 !important;
+    gap: 12px !important;
+    background: transparent !important;
+}
+
+[class*="panels_"] [class*="avatarWrapper_"] {
+    margin: 0 !important;
+    padding: 0 !important;
+    justify-content: center !important;
+}
+
+[class*="panels_"] [class*="nameTag_"] {
+    display: none !important;
+}
+    
+[class*="panels_"] [class^="container_"] > div:last-child {
+    flex-direction: column !important;
+    gap: 8px !important;
+}
+
+[class*="panels_"] button {
+    display: flex !important;
+}
+
+.title_z_gUBg {
+    background: rgb(27 26 30 / 25%) !important;
+    margin-top: 1px !important;
+    max-height: 40px !important;
+}
+
+.container_g6VwXp {
+    max-width: 215px !important;
+    max-height: 45px !important;
+}
+
+.content_pog62O, .page_pog62O, .sidebarList_pog62O {
+    margin-top: -27px !important;
+    margin-bottom: -32px !important;
+}
+
+.bar_3zSH5d {
+    display: none !important;
+}
+
+ .sidebarResizeHandle_pog62O {
+    background: rgba(233, 233, 233, 0.06) !important;
+    box-shadow: black !important;
+ }
+
+.drawerSizingWrapper_58b0l2, .focusLock__KoJTP, .outer_c0bea0,
+.layer__59d0d, .menu_M3qk4j, .container_dvN-MP, .animatorRight_98D4cN,
+.animatorTop_98D4cN, .animatorLeft_98D4cN {
+    background: rgb(27 26 30 / 90%) !important;
+}
+
+.listbox_cfc01a, .hiddenVisually_FX8kaC, .popover_81IzEA {
+    background: rgb(27 26 30 / 70%) !important;
+}
+
+.container__9c314 {
+    border: white !important;
+    border-radius: 8px !important;
+}
+
+[class*="body-sm/medium_"][class*="container_"] {
+    background: none !important;
+    border: none !important;
+}
+
+[class*="voiceButtonsContainer_"] {
+    background: rgba(39, 39, 39, 0.102) !important;
+    border: 20px !important;
+    border-radius: 15px !important;
+    position: absolute !important;
+    left: 78px !important;
+    bottom: -130px !important;
+    gap: calc(var(--space-80) + 72px) !important;
+}
+
+[class*="actionButtons_"] {
+    background: rgba(19, 19, 19, 0.019) !important;
+    border: 10px !important;
+    border-radius: 15px !important;
+    position: absolute !important;
+    left: 80px !important;
+    bottom: -170px !important;
+    display: flex !important;
+}
+
+[class*="panel_"][class*="activityPanel_"] {
+    display: none !important;
+}
+
+[class*="rtcConnectionStatus_"] > [class*="labelWrapper"] {
+    display: none !important;
+}
+
+[class*="wrapper_"] [class*="rtcConnectionStatusWrapper_"] {
+    position: absolute !important;
+    left: 10px !important;
+    bottom: -5px !important;
+}
